@@ -1,43 +1,41 @@
 
-# Sistema de Autenticação de Usuários
+# API REST de Gerenciamento de Tarefas
 
-Aplicação desenvolvida com Python e Flask para gerenciamento e autenticação de usuários, utilizando banco de dados SQLite.
+API REST desenvolvida com Python e Flask para gerenciamento de tarefas, implementando operações CRUD (Create, Read, Update e Delete).
 
 ## Sobre o projeto
 
-O objetivo deste projeto é implementar funcionalidades de cadastro, login e gerenciamento de usuários, praticando conceitos de autenticação, controle de acesso e integração com banco de dados.
+Este projeto foi desenvolvido durante meus estudos de Python, com o objetivo de praticar a criação de APIs REST, manipulação de dados JSON e implementação de rotas HTTP.
 
 ## Funcionalidades
 
-- Cadastro de usuários.
-- Login e autenticação.
-- Gerenciamento de sessões.
-- Logout de usuários.
-- Consulta de informações de usuários.
-- Atualização de dados.
-- Exclusão de usuários.
-- Proteção de rotas que exigem autenticação.
+- Criar novas tarefas.
+- Listar todas as tarefas cadastradas.
+- Consultar uma tarefa específica por ID.
+- Atualizar informações de uma tarefa.
+- Excluir tarefas.
+- Retornar mensagens e códigos HTTP para operações realizadas.
 
 ## Tecnologias utilizadas
 
 - Python
 - Flask
-- Flask-Login
-- Flask-SQLAlchemy
-- SQLite
+- JSON
+- Requests
+- Pytest
 
 ## Como executar
 
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/Vitinholiveira/sample-flask-auth.git
+git clone https://github.com/Vitinholiveira/task-flask-crud.git
 ```
 
 2. Entre na pasta:
 
 ```bash
-cd sample-flask-auth
+cd task-flask-crud
 ```
 
 3. Crie um ambiente virtual:
@@ -46,8 +44,9 @@ cd sample-flask-auth
 python -m venv venv
 ```
 
-4. Ative o ambiente virtual no Windows:
+4. Ative o ambiente virtual:
 
+Windows:
 ```bash
 venv\Scripts\activate
 ```
@@ -64,13 +63,25 @@ pip install -r requirements.txt
 python app.py
 ```
 
+A API estará disponível localmente no endereço:
+
+`http://127.0.0.1:5000`
+
+## Testes
+
+O projeto possui arquivo de testes. Para executar:
+
+```bash
+pytest
+```
+
 ## Aprendizados
 
-- Implementação de autenticação com Flask-Login.
-- Gerenciamento de sessões.
-- Proteção de rotas.
-- Integração com banco de dados SQLite.
-- Operações CRUD para gerenciamento de usuários.
+- Criação de APIs REST com Flask.
+- Utilização de métodos HTTP.
+- Manipulação de dados JSON.
+- Implementação de operações CRUD.
+- Organização de rotas e respostas HTTP.
 
 ## Autor
 
